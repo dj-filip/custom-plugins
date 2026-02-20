@@ -1,0 +1,55 @@
+nav.just-sidebar-wrap ul {
+    list-style: none;
+}
+
+ul {
+    padding: 0;
+}
+
+ul.just-sidebar__sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .5s ease;
+}
+
+nav.just-sidebar-wrap li:not(.just-sidebar__sub-menu-child) {
+    margin-bottom: 12px;
+}
+
+ul.just-sidebar__sub-menu li:first-child {
+    margin-top: 10px;
+}
+
+ul.just-sidebar__sub-menu li:last-child {
+    margin-bottom: 10px;
+}
+
+nav.just-sidebar-wrap li:not(.just-sidebar__sub-menu-child) > a {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #002878;
+}
+
+li.just-sidebar__sub-menu-child > a {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #000;
+}
+
+li.just-sidebar__sub-menu-parent {
+    position: relative;
+}
+
+li.just-sidebar__sub-menu-parent::after {
+    content: url('https://dev1.strawhost.net/biocell/wp-content/uploads/2022/04/right-arrow-icon.svg');
+    position: absolute;
+    top: 0;
+    right: 0;
+    transition: transform .5s ease;
+}
+
+.just-sidebar__sub-menu-parent-active::after {
+    transform: rotate(90deg);
+}

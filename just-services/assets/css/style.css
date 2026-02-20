@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.just-services-wrap {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+}
+
+ul.just-services__list-wrap {
+    padding: 0;
+    list-style: none;
+}
+
+ul.just-services__sublist-wrap {
+    margin-top: 10px;
+}
+
+ul.just-services__list-wrap li {
+    margin-bottom: 10px;
+}
+
+ul.just-services__list-wrap a {
+    margin-bottom: 10px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+div.just-services__service {
+    flex-basis: 30%;
+}
+
+div.just-services__service-heading-wrap {
+    padding: 45px 30px;
+    background-color: #E4CDB9;
+}
+
+div.just-services__service-body {
+    padding: 30px 15px 30px 30px;
+    background-color: #F7FBFE;
+}
+
+li.just_services__list-category-heading {
+    font-weight: 700;
+}
+
